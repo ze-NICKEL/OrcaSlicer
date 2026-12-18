@@ -3072,7 +3072,7 @@ void GLGizmoCut3D::render_cut_plane_input_window(CutConnectors &connectors, floa
             if (m_part_selection.valid())
                 m_keep_as_parts = false;
 
-            m_imgui->bbl_checkbox(_L("Cut to parts"), m_keep_as_parts);
+            m_imgui->bbl_checkbox(_L("Keep Joined"), m_keep_as_parts);
             if (m_keep_as_parts) {
                 m_keep_upper = m_keep_lower = true;
                 m_place_on_cut_upper = m_place_on_cut_lower = false;
